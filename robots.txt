@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marharyta2323.github.io/ux-copy-library/sitemap.xml
